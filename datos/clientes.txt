@@ -1,0 +1,6 @@
+# id;nombre;documento;correo;telefono
+1;Juan Rodríguez;1001001001;juan.rodriguez@mail.com;3001234567
+2;María Fernanda López;1002002002;mafe.lopez@mail.com;3109876543
+3;Pedro Martínez;1003003003;pedro.martinez@mail.com;3204567890
+4;Sofía Herrera;1004004004;sofia.herrera@mail.com;3157654321
+5;Andrés Castillo;1005005005;andres.castillo@mail.com;3012223344

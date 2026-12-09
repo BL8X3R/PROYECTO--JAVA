@@ -1,0 +1,4 @@
+# id;nombre;documento;rol;correo;salario
+1;Ana María Gómez;1098765432;ASESOR;ana.gomez@crediya.com;2800000.00
+2;Carlos Pérez;1012345678;COBRADOR;carlos.perez@crediya.com;2300000.00
+3;Laura Rincón;52123456;ADMINISTRADOR;laura.rincon@crediya.com;4500000.00

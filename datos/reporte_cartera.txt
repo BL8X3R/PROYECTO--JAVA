@@ -1,0 +1,21 @@
+REPORTE DE CARTERA - CREDIYA S.A.S.
+Generado: 2026-12-09 07:04
+Fecha de corte: 2026-12-09
+
+== RESUMEN ==
+Préstamos: 6 (activos 5, pagados 1, vencidos 1)
+Capital prestado: $8.800.000,00
+Total a recaudar: $12.829.000,00
+Total recaudado:  $2.711.333,29
+Saldo pendiente:  $10.117.666,71
+
+== PRÉSTAMOS VENCIDOS ==
+#1 | Juan Rodríguez | venció 2026-10-09 | saldo $413.333,36
+
+== CLIENTES MOROSOS ==
+Sofía Herrera (doc 1004004004) | préstamos en mora: #4 | en mora $416.000,00 | saldo $832.000,00
+Juan Rodríguez (doc 1001001001) | préstamos en mora: #1 | en mora $413.333,36 | saldo $413.333,36
+
+== CARTERA POR EMPLEADO ==
+Ana María Gómez: $5.357.333,36
+Carlos Pérez: $4.760.333,35
